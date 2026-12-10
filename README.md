@@ -1,1 +1,1 @@
-# examen-final-HCI
+# ecohuella-peru
